@@ -1,2 +1,2 @@
 # 2DeeCAD
-2D CAD for laser cutting. Downloads are under Releases
+**2DeeCAD** is free 2D CAD software for laser cutting and engraving. **2DeeCAD** can also be used for other designs, but it is fine tuned for lasers. If you are comfortable using the command line in AutoCAD, you can do the same thing in **2DeeCAD**. However, you don't have to feel intimidated using **2DeeCAD**. If you dislike designing, **2DeeCAD** comes with built in Extras that allow you to get started.
